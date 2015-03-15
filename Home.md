@@ -19,6 +19,9 @@ Die Entwicklung verfolgt zwei Ziele, einerseits eine einfache App zum Erfassen v
 - Open Source
 - Volle Kontrolle über die Daten. Diese werden lokal und nicht in der Cloud gespeichert.
 
+## Benötigte Android Rechte
+- Lesen und Schreiben auf Schreiben --> Benötigt für das Erstellen und Einlesen von lokalen Backups
+
 ## Feature Request List
 - Google Drive Backup
 - Tag Fortsetzen / Unterbrechen
