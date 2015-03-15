@@ -20,7 +20,7 @@ Die Entwicklung verfolgt zwei Ziele, einerseits eine einfache App zum Erfassen v
 - Volle Kontrolle über die Daten. Diese werden lokal und nicht in der Cloud gespeichert.
 
 ## Benötigte Android Rechte
-- Lesen und Schreiben auf Schreiben --> Benötigt für das Erstellen und Einlesen von lokalen Backups
+- Lesen und Schreiben im Speichern --> Benötigt für das Erstellen und Einlesen von lokalen Backups
 
 ## Feature Request List
 - Google Drive Backup
