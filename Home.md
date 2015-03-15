@@ -18,13 +18,13 @@ Die Stechuhr-App dient zum einfachen Erfassen der Arbeitszeiten. Es ist ein priv
 - Volle Kontrolle über die Daten. Diese werden lokal und nicht in der Cloud gespeichert.
 
 ## Feature Request List
-- [] Google Drive Backup
-- [] Tag Fortsetzen / Unterbrechen
-- [] Überstundentage (Wochenendarbeit)
-- [] +/- Überstunden (Überstunden abfeiern, halbe Tage Urlaub)
-- [] Daten bearbeiten --> Tage mit Eintragungen markieren
-- [] Farbdesign
-- [] Bluetooth automode
-- [] WLAN automode
-- [] Geofencing automode
-- [] Android Wear Support
+- Google Drive Backup
+- Tag Fortsetzen / Unterbrechen
+- Überstundentage (Wochenendarbeit)
+- +/- Überstunden (Überstunden abfeiern, halbe Tage Urlaub)
+- Daten bearbeiten --> Tage mit Eintragungen markieren
+- Farbdesign
+- Bluetooth automode
+- WLAN automode
+- Geofencing automode
+- Android Wear Support
