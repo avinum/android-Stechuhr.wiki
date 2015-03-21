@@ -1,7 +1,0 @@
-- Erfassen von Arbeits- und Pausenzeiten
-- Übersichtliche Anzeige der wichtigsten Informationen auf Startseite der App (einstellbar)
-- Tages-, Wochen-, und Monatsübersicht
-- Unterstützung von Soll-Arbeitszeiten
-- Unterstützung von Mindestpausenzeiten
-- Sichern der Daten als lokales Backup
-- Manuelles Nachbearbeiten der Daten
