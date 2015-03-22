@@ -2,4 +2,4 @@
 
 ---
 
-[Feature Request List](/Feature-Request-Liste)
+[Feature Request Liste](/avinum/android-Stechuhr/wiki/Feature-Request-Liste)
