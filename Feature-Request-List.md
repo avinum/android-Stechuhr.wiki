@@ -1,0 +1,10 @@
+- Google Drive Backup
+- Tag Fortsetzen / Unterbrechen
+- Überstundentage (Wochenendarbeit)
+- +/- Überstunden (Überstunden abfeiern, halbe Tage Urlaub)
+- Daten bearbeiten --> Tage mit Eintragungen markieren
+- Farbdesign
+- Bluetooth automode
+- WLAN automode
+- Geofencing automode
+- Android Wear Support
