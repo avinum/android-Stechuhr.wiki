@@ -15,4 +15,4 @@
 ## Lebenslauf eines Request
 1. Datum, Autor, Status (_"eingereicht"_) und Beschreibung werden vom Einreicher eingetragen
 2. Die Entwickler bewerten die Einreichung und setzen den Status und die Priorität entsprechend
-3. Falls der Request angenommen wurde wird das Feature nach Möglichkeit umgesetzt  
+3. Falls der Request angenommen wurde, wird das Feature nach Möglichkeit umgesetzt  
