@@ -1,5 +1,8 @@
 | Datum      | Autor  | Status     | Priorität | Beschreibung        |
 |------------|--------|------------|-----------|---------------------|
+| 22.03.2015 | Atogar | eingereicht|           | Beim Klick auf "Tag beginnen" nicht den Tag zur aktuellen Zeit beginnen, sondern Zeitauwahl mit aktueller Zeit vorausgewählt anzeigen um Tag zu einer anderen Zeit beginnen zu können |
+| 22.03.2015 | Atogar | eingereicht|           | Beim langen Klick auf eine Zeit bei "Daten bearbeiten" die Zeit bearbeiten |
+| 22.03.2015 | Atogar | eingereicht|           | Beim Klick auf "Datenschutzerklärung" zur Dateschutzerklärung scrollen. |
 | 15.03.2015 | avinum | angenommen | 2         | Google Drive Backup |
 | 15.03.2015 | avinum | angenommen | 2         | Statistik Export |
 | 15.03.2015 | avinum | angenommen | 4         | Tag Fortsetzen / Unterbrechen |
