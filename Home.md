@@ -21,15 +21,3 @@ Die Entwicklung verfolgt zwei Ziele, einerseits eine einfache App zum Erfassen v
 
 ## Benötigte Android Rechte
 - Lesen und Schreiben im Speichern --> Benötigt für das Erstellen und Einlesen von lokalen Backups
-
-## Feature Request List
-- Google Drive Backup
-- Tag Fortsetzen / Unterbrechen
-- Überstundentage (Wochenendarbeit)
-- +/- Überstunden (Überstunden abfeiern, halbe Tage Urlaub)
-- Daten bearbeiten --> Tage mit Eintragungen markieren
-- Farbdesign
-- Bluetooth automode
-- WLAN automode
-- Geofencing automode
-- Android Wear Support
